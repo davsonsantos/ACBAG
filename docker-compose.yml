@@ -1,0 +1,11 @@
+services:
+  php:
+    build: .
+    ports:
+      - "82:80"
+    volumes:
+      - ./uploads:/var/www/html/uploads
+      - ./config.json:/var/www/html/config.json
+      - ./admin.php:/var/www/html/admin.php
+      - ./index.php:/var/www/html/index.php
+      - ./.user.ini:/var/www/html/.user.ini

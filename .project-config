@@ -1,0 +1,5 @@
+{
+    "host": "acbag.app.local",
+    "port": 82,
+    "npmScript": "dev"
+}
